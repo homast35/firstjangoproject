@@ -1,0 +1,41 @@
+[
+  {
+    "model": "flatpages.flatpage",
+    "pk": 1,
+    "fields": {
+      "url": "/page1/",
+      "title": "Страница 1",
+      "content": "<p>Это страница с изменёнными шрифтами и размерами текста.</p>",
+      "sites": [
+        1
+      ],
+      "template_name": "flatpages/page1.html"
+    }
+  },
+  {
+    "model": "flatpages.flatpage",
+    "pk": 2,
+    "fields": {
+      "url": "/page2/",
+      "title": "Страница 2",
+      "content": "<p>Это страница с повторяющимся контентом.</p>",
+      "sites": [
+        1
+      ],
+      "template_name": "flatpages/page2.html"
+    }
+  },
+  {
+    "model": "flatpages.flatpage",
+    "pk": 3,
+    "fields": {
+      "url": "/page3/",
+      "title": "Страница для администратора",
+      "content": "<p>Доступна только администратору.</p>",
+      "sites": [
+        1
+      ],
+      "template_name": "flatpages/page3.html"
+    }
+  }
+]
